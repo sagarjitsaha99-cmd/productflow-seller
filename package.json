@@ -1,0 +1,29 @@
+{
+  "name": "productflow-seller",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted ProductFlow digital product email delivery for Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "FROM_EMAIL": {
+        "description": "Your verified sender email address in Resend, e.g. delivery@yourdomain.com. Set this as a Worker variable."
+      },
+      "RAZORPAY_WEBHOOK_SECRET": {
+        "description": "Secret from the Razorpay webhook you create for this Worker. Add as a Worker secret after deployment."
+      },
+      "RESEND_API_KEY": {
+        "description": "Your Resend API key. Add as a Worker secret after deployment; never share it publicly."
+      },
+      "ADMIN_PASSWORD": {
+        "description": "Create a strong private password for the ProductFlow dashboard. Add as a Worker secret after deployment."
+      }
+    }
+  }
+}

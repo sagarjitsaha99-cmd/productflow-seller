@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "productflow-seller",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-20",
+  "observability": { "enabled": true },
+  "kv_namespaces": [
+    { "binding": "PRODUCT_CONFIG","id": "cec6bbb7026b40b1aa8184f729b16608" }
+  ],
+  "vars": {
+    "FROM_EMAIL": "sagarjitsaha99@gmail.com"
+  }
+}
